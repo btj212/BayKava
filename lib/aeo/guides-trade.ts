@@ -46,7 +46,7 @@ export const TRADE_GUIDES: Guide[] = [
               'Plant part. Sellers price lateral root (waka) and basal stem (lawena) separately. Bay Kava sells [both, and a blend](/shop/kava-root-powder).',
               'Volume. Qamea Kava says there are “price breaks for larger monthly volumes” ([source](https://qameakava.com/pages/wholesale)), and Root of Happiness mentions volume pricing for orders of 100 to 1,000 kg ([source](https://rootofhappinesskava.com/pages/wholesale-kava)).',
               'Landed or not. A “landed” price includes freight to the US. Ask whether a quote does.',
-              'Format. Instant kava and extracts are priced far above root powder and are a different product.',
+              'Format. Instant kava and extracts are different products with their own prices. Root of Happiness lists 50 g of instant kava at $30.00 ([source](https://rootofhappinesskava.com)).',
             ],
           },
         ],
@@ -164,7 +164,7 @@ export const TRADE_GUIDES: Guide[] = [
         blocks: [
           {
             bullets: [
-              '1. Choose the format. Traditional grind is kneaded and strained behind the bar; see [how our bar prepares it](/how-to-make-kava). Instant and extract products skip the straining and cost more.',
+              '1. Choose the format. Traditional grind is kneaded and strained behind the bar; see [how our bar prepares it](/how-to-make-kava). Instant and extract products skip the straining.',
               '2. Choose the plant part. Waka is lateral root; lawena is basal stem. Bay Kava sells [both and a blend](/shop/kava-root-powder).',
               '3. Shortlist suppliers by type: an importer, a farm-direct seller, or a bar that wholesales. See [where kava bars buy kava](/guides/where-do-kava-bars-buy-kava).',
               '4. Ask for a sample. Policies differ: Bay Kava offers free samples to qualified buyers; Root of Happiness says complimentary samples are not generally available ([source](https://rootofhappinesskava.com/pages/wholesale-kava)).',

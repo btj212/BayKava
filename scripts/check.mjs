@@ -22,7 +22,7 @@ const ok = (c, msg) => (c ? null : fails.push(msg))
 
 const get = async (u, opts = {}) => {
   try {
-    return await fetch(u, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0 (aeo-check)' }, ...opts })
+    return await fetch(u, { redirect: 'follow', signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'Mozilla/5.0 (aeo-check)' }, ...opts })
   } catch (e) {
     return { ok: false, status: 0, text: async () => '' }
   }
