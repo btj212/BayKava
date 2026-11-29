@@ -9,7 +9,7 @@ builds on its own. Copy the files below into the real project.
 | From this repo | Into the real project | Notes |
 |---|---|---|
 | `lib/aeo/` | `lib/aeo/` | Facts, schema builders, guide and comparison content |
-| `components/aeo/` | `components/aeo/` | Server components using the site's inline styles |
+| `components/aeo/` | `components/aeo/` | Server components using the site's inline styles, plus the Ahrefs tag |
 | `app/guides/` | `app/guides/` | Index plus 10 guide pages |
 | `app/compare/` | `app/compare/` | 5 comparison pages |
 | `app/contact/` | `app/contact/` | New page. `/contact` is a 404 today |
@@ -79,7 +79,24 @@ Each is one line. Reasons are in `AEO-REPORT.md`.
 9. **Open Graph**: no page has `og:` tags. Add `openGraph` to the root
    `metadata` (title, description, `images: ['/images/lounge-gathering.jpg']`).
 
-## 5. Check
+## 5. Ahrefs Web Analytics
+
+In the real root layout (`app/layout.tsx`), add the tag inside `<head>`:
+
+```tsx
+import { AhrefsAnalytics } from '@/components/aeo/analytics'
+
+<html lang="en">
+  <head>
+    <AhrefsAnalytics />
+  </head>
+  ...
+```
+
+Deploy, then click "Verify installation" in Ahrefs. It will fail until the
+tag is on the live site.
+
+## 6. Check
 
 ```bash
 npm run build

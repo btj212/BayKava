@@ -6,6 +6,7 @@
 import type { ReactNode } from 'react'
 import type { Metadata } from 'next'
 import { SITE, BUSINESS } from '@/lib/aeo/facts'
+import { AhrefsAnalytics } from '@/components/aeo/analytics'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -24,6 +25,9 @@ const nav = [
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        <AhrefsAnalytics />
+      </head>
       <body
         style={
           {
