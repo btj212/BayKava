@@ -1,25 +1,22 @@
-import type { MetadataRoute } from 'next'
-import { SITE, PRODUCTS } from '@/lib/aeo/facts'
-import { GUIDES } from '@/lib/aeo/guides'
-import { COMPARISONS } from '@/lib/aeo/comparisons'
+import type { MetadataRoute } from "next";
+import { COMPARISONS } from "@/lib/aeo/comparisons";
+import { GUIDES } from "@/lib/aeo/guides";
+import { products } from "@/lib/content";
+import { SEO } from "@/lib/metadata";
 
-/** Full replacement: the ten URLs live today plus the new AEO pages. */
+const BASE = "https://baykava.com";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const existing = [
-    '',
-    '/shop/kava-root-powder',
-    '/kava-bar-san-bruno',
-    '/wholesale',
-    '/our-quality',
-    '/our-story',
-    '/how-to-make-kava',
-    ...PRODUCTS.map((p) => `/products/${p.slug}`),
-  ]
+  const pages = Object.values(SEO)
+    .filter((s) => s.index)
+    .map((s) => s.path);
+  const productPaths = products.map((p) => `/products/${p.slug}`);
+  const existing = [...pages, ...productPaths].map((path) => ({ url: `${BASE}${path === "/" ? "" : path}` }));
   return [
-    ...existing.map((p) => ({ url: `${SITE}${p}` })),
-    { url: `${SITE}/contact` },
-    { url: `${SITE}/guides` },
-    ...GUIDES.map((g) => ({ url: `${SITE}/guides/${g.slug}`, lastModified: g.updated })),
-    ...COMPARISONS.map((c) => ({ url: `${SITE}/compare/${c.slug}`, lastModified: c.checked })),
-  ]
+    ...existing,
+    { url: `${BASE}/contact` },
+    { url: `${BASE}/guides` },
+    ...GUIDES.map((g) => ({ url: `${BASE}/guides/${g.slug}`, lastModified: g.updated })),
+    ...COMPARISONS.map((c) => ({ url: `${BASE}/compare/${c.slug}`, lastModified: c.checked })),
+  ];
 }

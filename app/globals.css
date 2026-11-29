@@ -1,0 +1,82 @@
+@import "../components/ledger/interactions.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* The designs switch to the mobile "Menu" header below 860px. */
+@media (max-width: 859.98px) {
+  .bk-wide {
+    display: none;
+  }
+}
+
+@media (min-width: 860px) {
+  .bk-narrow {
+    display: none;
+  }
+}
+
+/* Ledger — 2c Tanoa palette */
+body:has(.bk-l) {
+  background: #d9c9ab;
+}
+
+.bk-l a {
+  color: #2a1d14;
+  text-underline-offset: 3px;
+}
+
+.bk-l a:hover {
+  color: oklch(0.52 0.11 38);
+}
+
+.bk-l :focus-visible {
+  outline: 2px solid #2a1d14;
+  outline-offset: 2px;
+}
+
+.bk-l header :focus-visible,
+.bk-l footer :focus-visible,
+.bk-l nav[aria-label="Main"] :focus-visible {
+  outline-color: #f1e6d0;
+}
+
+.bk-l .bk-ph {
+  color: #2a1d14;
+}
+
+.l-cs-h0:hover {
+  background: oklch(0.52 0.11 38) !important;
+}
+
+.bk-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

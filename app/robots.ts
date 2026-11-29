@@ -1,33 +1,29 @@
-import type { MetadataRoute } from 'next'
-import { SITE } from '@/lib/aeo/facts'
+import type { MetadataRoute } from "next";
 
-/**
- * Replaces the current robots.txt. Same disallows as today; adds explicit
- * allow groups for the AI crawlers so the intent is unambiguous and survives
- * any future blanket rule.
- */
-const DISALLOW = ['/cart', '/checkout/', '/api/', '/coming-soon']
-const AI_BOTS = [
-  'GPTBot',
-  'OAI-SearchBot',
-  'ChatGPT-User',
-  'ClaudeBot',
-  'Claude-SearchBot',
-  'Claude-User',
-  'PerplexityBot',
-  'Perplexity-User',
-  'Google-Extended',
-  'Applebot-Extended',
-  'CCBot',
-]
+const DISALLOW = ["/cart", "/checkout/", "/api/", "/coming-soon"];
+
+/** Named so the intent is explicit and survives any future blanket rule. */
+const AI_CRAWLERS = [
+  "GPTBot",
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Google-Extended",
+  "Applebot-Extended",
+  "CCBot",
+];
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: '*', allow: '/', disallow: DISALLOW },
-      { userAgent: AI_BOTS, allow: '/', disallow: DISALLOW },
+      { userAgent: "*", allow: "/", disallow: DISALLOW },
+      { userAgent: AI_CRAWLERS, allow: "/", disallow: DISALLOW },
     ],
-    sitemap: `${SITE}/sitemap.xml`,
-    host: SITE,
-  }
+    sitemap: "https://baykava.com/sitemap.xml",
+    host: "https://baykava.com",
+  };
 }

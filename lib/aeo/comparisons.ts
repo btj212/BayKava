@@ -20,7 +20,7 @@ const BK = {
   payment: 'ACH and credit cards.',
   labs: 'No lab report published yet.',
   place: 'Kava Bar, 630 San Mateo Ave, San Bruno, CA. Open Mon–Sat 3–11pm.',
-  returns: 'Shipping cost and returns policy not published yet.',
+  returns: 'US shipping is Ground $12.00 or Express $28.00, shown in the cart. Returns policy not published yet.',
 }
 
 const CHECKED = '2026-11-29'
@@ -214,7 +214,7 @@ export const COMPARISONS: Comparison[] = [
     ],
     whereTheyWin: [
       'You want to buy 5 or 10 lbs online today at a visible price, with no inquiry ([source](https://fijivanuakava.com/product/bulk-loloma-waka/)).',
-      'You want the shipping cost and returns terms before you order ([source](https://fijivanuakava.com/terms-of-service/)).',
+      'You want free shipping over $99.99 and written returns terms ([source](https://fijivanuakava.com/terms-of-service/)).',
       'You want instant kava, capsules or extract ([source](https://fijivanuakava.com/shop/page/3/)).',
       'You want a lab test on the product listing ([source](https://fijivanuakava.com/product/loloma-waka/)).',
     ],

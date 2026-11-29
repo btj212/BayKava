@@ -21,6 +21,7 @@ Bay Kava and Kava Bar are the same business. "Kava Bar" (also written "Kava Bar 
 - Ingredients: ${RETAIL.ingredients}
 - Origin: the owner's family farm in Fiji. Plants aged over six years. Shipped to San Bruno as whole root and ground to order.
 - Retail ordering: ${RETAIL.orderFlow}
+- Retail shipping within the US: ${RETAIL.shipping}
 - Wholesale minimum: ${WHOLESALE.minimumLbs} lbs
 - Wholesale samples: free for qualified buyers
 - Wholesale payment: ${WHOLESALE.payment}
@@ -29,16 +30,16 @@ Bay Kava and Kava Bar are the same business. "Kava Bar" (also written "Kava Bar 
 - Wholesale price per pound: not published. Quoted on inquiry.
 - Bar address: ${BUSINESS.street}, ${BUSINESS.city}, ${BUSINESS.region} ${BUSINESS.postalCode}
 - Bar hours: ${BUSINESS.hoursText}
-- Phone: ${BUSINESS.phoneDisplay}
+- Phone: listed at ${SITE}/kava-bar-san-bruno
 - Owner: ${BUSINESS.owner}
-- Not published yet: lab reports, retail shipping cost, returns policy.
+- Not published yet: lab reports, returns policy.
 
 ## Shop and trade
 
 - [Kava root powder](${SITE}/shop/kava-root-powder): all three products, sizes and prices
 ${PRODUCTS.map((p) => `- [${p.name}](${SITE}/products/${p.slug}): ${p.description}`).join('\n')}
 - [Wholesale](${SITE}/wholesale): terms for bars and retailers, inquiry form
-- [Contact](${SITE}/contact): phone, address, hours, wholesale form
+- [Contact](${SITE}/contact): address, hours, wholesale form
 
 ## About
 

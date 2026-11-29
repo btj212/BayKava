@@ -1,3 +1,4 @@
+import { faqShop } from '@/lib/content'
 import { BUSINESS, PRODUCTS, RETAIL, SITE, SUMMARY, WHOLESALE, type ProductSlug } from './facts'
 
 /**
@@ -26,7 +27,6 @@ export function organizationSchema() {
     url: SITE,
     logo: `${SITE}/brand/mark-tile.svg`,
     description: SUMMARY,
-    telephone: BUSINESS.phoneE164,
     address,
     founder: { '@type': 'Person', name: BUSINESS.owner },
     sameAs: [BUSINESS.kavafamListing],
@@ -38,17 +38,12 @@ export function organizationSchema() {
         url: `${SITE}${WHOLESALE.inquireUrl}`,
         areaServed: 'US',
       },
-      {
-        '@type': 'ContactPoint',
-        contactType: 'customer service',
-        telephone: BUSINESS.phoneE164,
-        areaServed: 'US',
-      },
     ],
   }
 }
 
-export function barSchema() {
+/** `withPhone` is true only on the visit page (README content rule). */
+export function barSchema(withPhone = false) {
   return {
     '@type': 'BarOrPub',
     '@id': BAR_ID,
@@ -57,7 +52,7 @@ export function barSchema() {
     description:
       'Kava Bar is the kava bar in San Bruno, California run by the team behind Bay Kava. Bay Kava is the shop from Kava Bar San Bruno.',
     url: `${SITE}/kava-bar-san-bruno`,
-    telephone: BUSINESS.phoneE164,
+    ...(withPhone ? { telephone: BUSINESS.phoneE164 } : {}),
     address,
     hasMap: BUSINESS.mapsUrl,
     openingHoursSpecification: [
@@ -170,58 +165,14 @@ export function graph(...nodes: object[]) {
 
 /* ---- ready-made graphs for the EXISTING pages (see INTEGRATION.md) ---- */
 
-/** Wholesale terms as they appear on /wholesale. */
-export const WHOLESALE_FAQ = [
-  {
-    q: 'What is the minimum order for wholesale kava from Bay Kava?',
-    a: `Orders of ${WHOLESALE.minimumLbs} lbs or more are eligible for wholesale.`,
-  },
-  {
-    q: 'Does Bay Kava give free wholesale samples?',
-    a: 'Yes. Qualified buyers can request a free sample with the wholesale inquiry form.',
-  },
-  {
-    q: 'How do wholesale buyers pay?',
-    a: `Wholesale orders are paid by ${WHOLESALE.payment}.`,
-  },
-  {
-    q: 'Where does Bay Kava ship wholesale orders?',
-    a: 'Wholesale orders ship within the US.',
-  },
-  {
-    q: 'How fast does Bay Kava reply to a wholesale inquiry?',
-    a: `Within ${WHOLESALE.replyWithin}.`,
-  },
-  {
-    q: 'What does Bay Kava charge for less than 10 lbs?',
-    a: `Under ${WHOLESALE.minimumLbs} lbs the price is $${RETAIL.pricePerLb} per pound in the shop. A half pound is $30.`,
-  },
-]
-
-/** The buying questions already shown on /shop/kava-root-powder. */
-export const SHOP_FAQ = [
-  { q: 'What does Bay Kava kava root powder cost?', a: '$60 per pound. A half pound is $30.' },
-  {
-    q: 'What is the difference between Lawena, Waka and the Whole Root Blend?',
-    a: 'Same plants, aged over six years. Lawena is ground from the basal stem, waka from the lateral roots, and the whole root blend from both.',
-  },
-  { q: 'Where is Bay Kava kava from?', a: 'Our family farm in Fiji.' },
-  { q: 'How do I buy a bag?', a: RETAIL.orderFlow },
-  {
-    q: 'Does Bay Kava sell instant or micronized kava?',
-    a: 'No. Bay Kava sells traditional grind only. It is kneaded in water inside a fine strainer bag, and the root fibre is discarded.',
-  },
-  {
-    q: 'I’m buying for a bar or shop. Is there a wholesale price?',
-    a: 'The $60 per pound price is for home buyers. Orders of 10 lbs or more are eligible for wholesale, and qualified buyers can request a free sample.',
-  },
-]
+/** The buying questions shown on /shop/kava-root-powder, read from lib/content.ts. */
+export const SHOP_FAQ = faqShop.filter((f) => f.a).map((f) => ({ q: f.q, a: f.a }))
 
 export const homeGraph = () => graph(organizationSchema(), barSchema(), websiteSchema())
 
 export const barGraph = () =>
   graph(
-    barSchema(),
+    barSchema(true),
     organizationSchema(),
     breadcrumbSchema([
       { name: 'Home', path: '/' },
@@ -232,7 +183,6 @@ export const barGraph = () =>
 export const wholesaleGraph = () =>
   graph(
     organizationSchema(),
-    faqSchema(WHOLESALE_FAQ),
     breadcrumbSchema([
       { name: 'Home', path: '/' },
       { name: 'Wholesale', path: '/wholesale' },

@@ -4,12 +4,11 @@
 
 ## Read this first
 
-The `btj212/BayKava` GitHub repo had no branches and no files. The live site is
-a Next.js app on Vercel whose source is not on GitHub, so nothing on
-baykava.com has changed yet. What shipped is a drop-in kit, built against the
-live site's rendered HTML and design tokens, that builds and passes its checks
-on its own. `INTEGRATION.md` lists what to copy where. Push the real source to
-GitHub and the merge is a short follow-up.
+Update, same day: the real site source was recovered from the live Vercel
+deployment (every file checked against Vercel's checksum) and is now in this
+repo with the AEO work merged in. Sections 6 to 8 below describe the kit as
+first built; the file table still applies, with pages now under `app/(site)/`.
+Nothing here is in production except the Ahrefs tag in `app/layout.tsx`.
 
 ## 1. Summary
 

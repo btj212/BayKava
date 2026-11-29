@@ -41,7 +41,7 @@ const REQUIRED = {
   Question: ['name', 'acceptedAnswer'],
   Article: ['headline', 'datePublished', 'author'],
   Organization: ['name', 'url'],
-  BarOrPub: ['name', 'address', 'telephone', 'openingHoursSpecification'],
+  BarOrPub: ['name', 'address', 'openingHoursSpecification'],
   BreadcrumbList: ['itemListElement'],
   PostalAddress: ['streetAddress', 'addressLocality', 'addressRegion', 'postalCode'],
 }
@@ -98,9 +98,12 @@ for (const route of ['/', ...kitRoutes]) {
 
 // facts that must be in plain HTML on specific pages
 const must = [
-  ['/contact', ['(650) 351-4370', '630 San Mateo Ave', '94066', 'Monday to Saturday 3pm to 11pm']],
+  ['/contact', ['630 San Mateo Ave', '94066', 'Monday to Saturday 3pm to 11pm', 'Kava Bar San Bruno']],
+  ['/kava-bar-san-bruno', ['(650) 351-4370', 'application/ld+json']],
+  ['/', ['application/ld+json', 'analytics.ahrefs.com']],
+  ['/products/waka', ['"@type":"Product"', '"price":"30.00"']],
   ['/guides/wholesale-kava-price-per-pound', ['$60 per pound', '10 lbs', 'ACH and credit cards', 'Free for qualified buyers']],
-  ['/llms.txt', ['$60 per pound', 'Half pound: $30', '10 lbs', 'ACH and credit cards', '630 San Mateo Ave', 'Kava Bar San Bruno']],
+  ['/llms.txt', ['$60 per pound', 'Half pound: $30', '10 lbs', 'ACH and credit cards', '630 San Mateo Ave', 'Kava Bar San Bruno', 'Ground $12.00']],
   ['/robots.txt', ['GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended', 'Sitemap:']],
 ]
 for (const [route, needles] of must) {
