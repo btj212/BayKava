@@ -1,0 +1,1088 @@
+[
+ {
+  "id": "W1",
+  "question": "Where can I buy wholesale kava root powder in the US?",
+  "brands": [
+   "Herbco (Monterey Bay Herb Co)",
+   "Mountain Rose Herbs",
+   "Starwest Botanicals",
+   "Drinkroot",
+   "Kava Moon (Faire)",
+   "Botanic Healthcare"
+  ],
+  "urls": [
+   "https://mountainroseherbs.com/kava-kava-powder",
+   "https://www.herbco.com/c-322-kava-kava-root.aspx",
+   "https://herbco.com/p-924-kava-kava-root-powder.aspx",
+   "https://www.herbsdirect.com/products/kava-kava-root-1-lb-powder-starwest-botanicals",
+   "https://drinkroot.com/wholesale",
+   "https://www.faire.com/brand/b_cacvwtkxhp"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Generic bulk-herb product pages with per-pound tiers win; plus one dedicated /wholesale page and Faire/Alibaba listings."
+ },
+ {
+  "id": "W2",
+  "question": "What is the wholesale price of kava per pound?",
+  "brands": [
+   "Herbco",
+   "Mountain Rose Herbs",
+   "Kava Facts (Substack)",
+   "Awa Hale",
+   "Drinkroot",
+   "Faire brands"
+  ],
+  "urls": [
+   "https://herbco.com/p-924-kava-kava-root-powder.aspx",
+   "https://mountainroseherbs.com/kava-kava-root",
+   "https://kavafacts.substack.com/p/kava-types",
+   "https://www.herbco.com/c-322-kava-kava-root.aspx",
+   "https://pharmaoffer.com/api-excipient-supplier/transactions/kava",
+   "https://drinkroot.com/wholesale"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": true,
+  "note": "No page states a wholesale per-pound price; retail listings with visible prices (Herbco ~$59.53/lb) and a Substack average fill in."
+ },
+ {
+  "id": "W3",
+  "question": "Where do kava bars buy their kava?",
+  "brands": [
+   "Bula Kafe",
+   "Kavasutra",
+   "Bula Kava House",
+   "r/Kava vendor wiki"
+  ],
+  "urls": [
+   "https://doubleblindmag.com/where-to-buy-kava/",
+   "https://reddit.sudovanilla.org/r/Kava/wiki/vendors",
+   "https://tastingtable.com/691750/kava-bar-what-is-kava-kavasutra-bula-kava-house-judd-rench",
+   "https://www.insidehook.com/drinks/kava-drink",
+   "https://www.baristamagazine.com/kava-and-kratom-find-a-place-in-the-coffee-world-part-two",
+   "https://vinepair.com/articles/what-kava-kava-drink/"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": true,
+  "note": "No page answers directly; consumer media explainers and the r/Kava vendor wiki rank, no supplier pages."
+ },
+ {
+  "id": "W4",
+  "question": "How do I source kava for a new kava bar?",
+  "brands": [
+   "Kavasutra",
+   "MeloMelo",
+   "Bula Kafe"
+  ],
+  "urls": [
+   "https://www.baristamagazine.com/kava-and-kratom-find-a-place-in-the-coffee-world-part-two",
+   "https://www.tastingtable.com/1852295/how-kava-is-made/",
+   "https://lookout.co/honing-the-harvest-a-look-inside-melomelos-abundant-kava-farm/story",
+   "https://baristamagazine.com/know-your-ingredients-kava",
+   "https://doubleblindmag.com/where-to-buy-kava/",
+   "https://www.insidehook.com/drinks/kava-drink"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": true,
+  "note": "Trade press (Barista Magazine) and food media win; no supplier sourcing guide, wholesale contacts or pricing surfaced."
+ },
+ {
+  "id": "W5",
+  "question": "Which wholesale kava suppliers give free samples?",
+  "brands": [
+   "Kava Haven",
+   "Usakava",
+   "Drinkroot",
+   "Kavahana",
+   "Faire brands",
+   "Mountain Rose Herbs"
+  ],
+  "urls": [
+   "https://kavahaven.com/pages/wholesale",
+   "https://docs.google.com/forms/d/e/1FAIpQLSeOwF192SsZgVjEyzz2hCLTkL__iFT9vrMs8OZM2bdvqTv4lQ/viewform",
+   "https://drinkroot.com/wholesale",
+   "https://www.faire.com/brand/b_cacvwtkxhp",
+   "https://tally.so/r/waY1RW",
+   "https://www.faire.com/brand/b_afqsnp3jqc"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Wholesale pages that literally state 'complimentary samples' win (Kava Haven); even a Google Form sample offer ranks."
+ },
+ {
+  "id": "W6",
+  "question": "What is the minimum order for wholesale kava?",
+  "brands": [
+   "Drinkroot",
+   "Kava Haven",
+   "Kavahana",
+   "Motherland Kava (Faire)",
+   "Kava Moon (Faire)",
+   "Freshdi listing"
+  ],
+  "urls": [
+   "https://drinkroot.com/wholesale",
+   "https://kava-haven-lurfv9hrxkn.gorgias.help/en-US/articles/wholesale-and-retailer-info-239387",
+   "https://www.faire.com/brand/b_cacvwtkxhp",
+   "https://kavahaven.com/pages/wholesale",
+   "https://tally.so/r/waY1RW",
+   "https://freshdi.com/product/Premium-Noble-Kava-Powder"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Wholesale pages and help-center FAQs win; few state a number - Faire minimums ($100-$300) are the only concrete figures."
+ },
+ {
+  "id": "W7",
+  "question": "Who sells bulk Fijian kava direct from the farm?",
+  "brands": [
+   "Root of Happiness",
+   "Heritage Kava",
+   "Fiji Kava (fijikava.com)",
+   "Vude Kava",
+   "Drexx Kava",
+   "Two Mountain Kava"
+  ],
+  "urls": [
+   "https://rootofhappinesskava.com/products/fresh-frozen-fijian-kava-1lb",
+   "https://reach.dog/shop/root-of-happiness/products/copy-of-premium-fijian-kava-powder-1-2lb-wholesale-case-12ct",
+   "https://sites.google.com/view/yaqonaorigin/drexx-kava",
+   "https://sites.google.com/view/vudekava/home/our-products",
+   "https://whlsome.com/products/heritage-kava-premium-fiji-noble-kava-root-powder-16-oz-1lb",
+   "https://shop.thesourcebulkfoods.com.au/product/kava-root-powder/"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Product pages with 'Fijian', 'bulk' and 'direct from our farm' wording win; small Google Sites sellers rank too."
+ },
+ {
+  "id": "W8",
+  "question": "Best wholesale kava supplier for kava bars",
+  "brands": [
+   "Drinkroot",
+   "Kavahana",
+   "Kava Haven",
+   "Mitra9",
+   "Kava Moon (Faire)",
+   "Kava Luv (Faire)"
+  ],
+  "urls": [
+   "https://www.faire.com/brand/b_cacvwtkxhp",
+   "https://onrec.com/node/127281",
+   "https://drinkroot.com/wholesale",
+   "https://tally.so/r/waY1RW",
+   "https://fijikava.yolasite.com/",
+   "https://kavahaven.com/pages/wholesale"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "No independent ranking exists; wholesale pages naming 'kava bars' as customers and Mitra9 sponsored placements win."
+ },
+ {
+  "id": "W9",
+  "question": "How much kava does a kava bar use per week?",
+  "brands": [],
+  "urls": [
+   "https://kavaforums.com/forum/goto/post?id=109916",
+   "https://tripsafe.org/kava",
+   "https://www.rollingstone.com/culture/news/kava-inside-the-all-natural-high-thats-sweeping-america-w517881",
+   "https://drugscience.org.uk/kava",
+   "https://www.nccih.nih.gov/news/alerts/kava/",
+   "https://health.clevelandclinic.org/what-is-kava"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": true,
+  "note": "Complete gap: only personal-dosage, health and forum pages; nothing gives bar-level weekly volume."
+ },
+ {
+  "id": "W10",
+  "question": "Wholesale waka kava powder supplier",
+  "brands": [
+   "Fiji kava wholesalers (fijikava.yolasite.com)",
+   "Vude Kava",
+   "Bula Kava House",
+   "Wakacon",
+   "Mountain Rose Herbs",
+   "Kavahana"
+  ],
+  "urls": [
+   "https://mountainroseherbs.com/kava-kava-powder",
+   "https://fijikava.yolasite.com/",
+   "https://sites.google.com/view/vudekava/home/our-products",
+   "https://reach.dog/shop/bula-kava-house/products/kava-root-waka-kava-powder",
+   "https://tally.so/r/waY1RW",
+   "https://www.herbco.com/c-322-kava-kava-root.aspx"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Weak field: a Yola site and a Google Site rank for 'waka' wholesale; no strong US waka wholesale page."
+ },
+ {
+  "id": "W11",
+  "question": "Wholesale lawena kava supplier",
+  "brands": [
+   "Drinkroot",
+   "Kava Haven",
+   "Wakacon",
+   "Kava Vinaka (via reach.dog)",
+   "Karan's Kava (Faire)",
+   "Mountain Rose Herbs"
+  ],
+  "urls": [
+   "https://drinkroot.com/wholesale",
+   "https://kavahaven.com/pages/wholesale",
+   "https://reach.dog/shop/kava-vinaka/products/lawena",
+   "https://fijikava.yolasite.com/",
+   "https://www.faire.com/brand/b_afqsnp3jqc?signUp=1",
+   "https://www.ubuy.com.ph/product/SMX8A6-wakacon-kava-lawena-powder-fijian-noble-premium-high-quality-kava-root-powder-16oz"
+  ],
+  "baykava": false,
+  "bar_named": "n/a",
+  "no_source": true,
+  "note": "Generic brand wholesale pages and retail lawena listings win; no page offers lawena specifically at wholesale."
+ },
+ {
+  "id": "W12",
+  "question": "How do I check a wholesale kava supplier's lab report?",
+  "brands": [
+   "Root of Happiness",
+   "Kava Society NZ",
+   "Nored Farms",
+   "Kava Coalition"
+  ],
+  "urls": [
+   "https://www.tapatalk.com/groups/kavalounge/ensuring-the-quality-of-kava-t1468.html",
+   "https://www.rootofhappinesskava.com/pages/lab-tests",
+   "https://noredfarms.netlify.app/articles/how-to-read-coa",
+   "https://kavasociety.nz/pages/certificates-of-analysis",
+   "https://kavasociety.nz/purity-and-quality",
+   "https://www.eznewswire.com/newsroom/comprehensive-kava-industry-product-testing-standards-now-available"
+  ],
+  "baykava": false,
+  "bar_named": "n/a",
+  "no_source": true,
+  "note": "Vendor lab-test pages, forum threads and generic COA guides; no wholesale-buyer checklist for kava lab reports exists."
+ },
+ {
+  "id": "W13",
+  "question": "How do I read a kava lab certificate (COA)?",
+  "brands": [
+   "Kava Society NZ",
+   "Nored Farms",
+   "Mountain Rose Herbs",
+   "SC Labs",
+   "ACS Laboratory",
+   "BSCG"
+  ],
+  "urls": [
+   "https://noredfarms.netlify.app/articles/how-to-read-coa",
+   "https://kavasociety.nz/pages/certificates-of-analysis",
+   "https://blog.mountainroseherbs.com/how-to-read-a-certificate-of-analysis",
+   "https://www.sclabs.com/how-to-read-a-coa/",
+   "https://acslab.com/how-to-read-a-coa",
+   "https://www.bscg.org/blogs/single/how-to-read-a-supplement-coa-results-and-red-flags"
+  ],
+  "baykava": false,
+  "bar_named": "n/a",
+  "no_source": true,
+  "note": "Cannabis/supplement 'how to read a COA' guides dominate; only Kava Society NZ is kava-specific, and it is brief."
+ },
+ {
+  "id": "W14",
+  "question": "How can I tell kava is not mixed with kratom or other fillers?",
+  "brands": [
+   "Kava Society NZ",
+   "Drug Science (UK)",
+   "Nebraska Medicine"
+  ],
+  "urls": [
+   "https://drugscience.org.uk/kava",
+   "https://kavasociety.nz/purity-and-quality",
+   "https://www.nutraingredients.com/Article/2025/11/04/is-kratom-tarnishing-kavas-rep/",
+   "https://www.bloomberg.com/news/articles/2023-11-10/kratom-and-kava-what-it-is-legality-dangers-and-side-effects",
+   "https://www.tapatalk.com/groups/kavalounge/ensuring-the-quality-of-kava-t1468.html",
+   "https://www.nebraskamed.com/node/31411"
+  ],
+  "baykava": false,
+  "bar_named": "n/a",
+  "no_source": true,
+  "note": "News, health and drug-policy pages on kava vs kratom; no seller page gives a direct purity-verification checklist."
+ },
+ {
+  "id": "W15",
+  "question": "Bulk noble kava by the kilo price",
+  "brands": [
+   "Root of Happiness (via reach.dog)",
+   "Vude Kava",
+   "Herbco (Monterey Bay Herb Co)",
+   "Kava Society NZ",
+   "Nakamal At Home (via reach.dog)",
+   "Mountain Rose Herbs"
+  ],
+  "urls": [
+   "https://sites.google.com/view/vudekava/home/our-products",
+   "https://reach.dog/shop/root-of-happiness/products/superior-vanuatu-kava-powder-bulk-1kg",
+   "https://reach.dog/shop/root-of-happiness/products/copy-of-premium-fijian-kava-powder-1-2lb-wholesale-case-12ct",
+   "https://herbco.com/p-924-kava-kava-root-powder.aspx",
+   "https://kavasociety.nz/blogs/default-blog/how-to-choose-the-right-kava",
+   "https://reddit.sudovanilla.org/r/Kava/wiki/vendors"
+  ],
+  "baykava": false,
+  "bar_named": "n/a",
+  "no_source": false,
+  "note": "1kg product pages with a visible price win (roughly $110-150/kg); price-in-snippet listings get quoted."
+ },
+ {
+  "id": "W16",
+  "question": "Kava wholesale distributors in California",
+  "brands": [
+   "Kava Haven",
+   "Drinkroot",
+   "Kavahana",
+   "Karan's Kava (Faire)",
+   "Kava Luv (Faire)",
+   "Leilo (Faire)"
+  ],
+  "urls": [
+   "https://kavahaven.com/pages/find-a-distributor",
+   "https://kavahaven.com/pages/wholesale",
+   "https://drinkroot.com/wholesale",
+   "https://www.faire.com/brand/b_cacvwtkxhp",
+   "https://tally.so/r/waY1RW",
+   "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/ConsumerFactsKava.aspx"
+  ],
+  "baykava": false,
+  "bar_named": "not named",
+  "no_source": true,
+  "note": "Brand wholesale/distributor pages and Faire storefronts win; no California-based kava root distributor is named."
+ },
+ {
+  "id": "W17",
+  "question": "Can I buy kava wholesale with a credit card or do suppliers want wire transfer?",
+  "brands": [
+   "Kava Haven",
+   "Mitra9",
+   "PayKings",
+   "Faire",
+   "Melio",
+   "Tipalti"
+  ],
+  "urls": [
+   "https://paykings.com/blog/kava-merchant-account/",
+   "https://kava-haven-lurfv9hrxkn.gorgias.help/en-US/articles/wholesale-and-retailer-info-239387",
+   "https://www.jasminedirectory.com/blog/wholesale-kava-from-mitra9-streamlined-processes-for-bulk-purchasing/",
+   "https://meliopayments.com/industries/wholesale/",
+   "https://tipalti.com/en-ca/blog/best-way-to-pay-overseas-suppliers/",
+   "https://www.faire.com/brand/b_cacvwtkxhp"
+  ],
+  "baykava": false,
+  "bar_named": "n/a",
+  "no_source": true,
+  "note": "Generic B2B payment-processor content (plus crypto KAVA noise); no kava supplier states its wholesale payment methods."
+ },
+ {
+  "id": "W18",
+  "question": "How long does bulk kava root powder stay fresh and how should a bar store it?",
+  "brands": [
+   "Kava Society NZ",
+   "Green Jeeva",
+   "NOW Foods",
+   "The Source Bulk Foods"
+  ],
+  "urls": [
+   "https://www.tapatalk.com/groups/kavalounge/how-do-y-all-store-your-kava-root-t595.html",
+   "https://shelflife-6qt.pages.dev/product/kava-drink-mix",
+   "https://medx.it.com/does-kava-lose-potency-over-time",
+   "https://welly.it.com/how-long-does-kava-stay-good-for-once-made",
+   "https://kavasociety.nz/blog/2022/12/31/how-great-kava-powders-are-made-processing-steps-and-why-each-one-matters?format=amp",
+   "https://foodstandards.gov.au/sites/default/files/2025-01/Kava%20risk%20advice%202025.pdf"
+  ],
+  "baykava": false,
+  "bar_named": "n/a",
+  "no_source": false,
+  "note": "Low-quality shelf-life blogs and a forum thread answer it; no authoritative seller or bar-focused storage guide."
+ },
+ {
+  "id": "W19",
+  "question": "Is it cheaper to import kava from Fiji directly or buy from a US wholesaler?",
+  "brands": [
+   "Root of Happiness",
+   "Best Fiji Kava Inc",
+   "Mountain Rose Herbs"
+  ],
+  "urls": [
+   "https://www.samoanews.com/node/132079",
+   "https://www.fijitimes.com.fj/?p=811021",
+   "https://baf.com.fj/kava/",
+   "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/best-fiji-kava-inc-623296-02162022",
+   "https://rootofhappinesskava.com/blogs/articles/good-news-for-kava-lovers-kava-industry-safe-for-now-from-major-tariff",
+   "https://www.csis.org/analysis/revitalizing-us-pacific-ties-through-kava-diplomacy"
+  ],
+  "baykava": false,
+  "bar_named": "n/a",
+  "no_source": true,
+  "note": "Pacific news on tariffs/exports and an FDA importer warning letter; no page compares direct-import versus US-wholesale cost."
+ },
+ {
+  "id": "W20",
+  "question": "What should a kava bar look for in a kava supplier?",
+  "brands": [
+   "Kava Society NZ",
+   "Root of Happiness",
+   "Mitra9",
+   "Kingdom of Kava",
+   "r/Kava vendor wiki"
+  ],
+  "urls": [
+   "https://kavasociety.nz/blogs/default-blog/how-to-choose-the-right-kava",
+   "https://rootofhappinesskava.com/blogs/articles/find-best-kava-vendor",
+   "https://www.browardpalmbeach.com/?p=40641707",
+   "https://reddit.sudovanilla.org/r/Kava/wiki/vendors",
+   "https://www.tapatalk.com/groups/kavalounge/ensuring-the-quality-of-kava-t1468.html",
+   "https://kavasociety.nz/pages/why-choose-our-kava"
+  ],
+  "baykava": false,
+  "bar_named": "n/a",
+  "no_source": false,
+  "note": "Vendor 'how to choose kava/vendor' blog posts and the r/Kava vendor wiki win; none is bar-owner specific."
+ },
+ {
+  "id": "H1",
+  "question": "Where is the best place to buy kava online?",
+  "brands": [
+   "Lami Kava",
+   "Kavahana",
+   "Bula Kava House",
+   "Coral Sea Kava",
+   "Melomelo Kava",
+   "Karuna Kava"
+  ],
+  "urls": [
+   "https://medium.com/@neilsmithtja2/where-to-buy-kava-drink-online-aec4888d7668",
+   "https://herb.co/guides/buy-best-kava-products-online",
+   "https://doubleblindmag.com/where-to-buy-kava/",
+   "https://reddit.sudovanilla.org/r/Kava/wiki/vendors",
+   "https://products.ktla.com/articles/health-and-wellness/supplements/health-best-kava-supplement",
+   "https://www.miamilivingmagazine.com/post/finding-kava-locally-bars-bottled-options-and-online-alternatives"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "r/Kava vendor wiki (via mirrors) plus affiliate/sponsored 'best kava' roundups and media guides win; no single clear winner."
+ },
+ {
+  "id": "H2",
+  "question": "Best kava root powder for beginners",
+  "brands": [
+   "FijiKava",
+   "Kava Society (NZ)",
+   "Drinkroot",
+   "Mountain Rose Herbs",
+   "TUI Kava",
+   "Harney & Sons"
+  ],
+  "urls": [
+   "https://kavasociety.nz/about-kava",
+   "https://bestreviews.com/articles/health-and-wellness/supplements/health-best-kava-supplement",
+   "https://drinkroot.com/blogs/about-kava/first-timers-guide-to-kava",
+   "https://www.mountainroseherbs.com/products/kava-kava-root-powder/profile",
+   "https://kavasociety.nz/types-and-forms-of-kava",
+   "https://voyagerinfo.com/best-traditional-kava-root-powder/"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Vendor first-timer guides and affiliate roundups win; they steer beginners to instant/micronized, away from traditional grind."
+ },
+ {
+  "id": "H3",
+  "question": "How much kava powder do I use per serving?",
+  "brands": [
+   "Drinkroot",
+   "Kava Society (NZ)",
+   "NOW Foods",
+   "Fullscript",
+   "Hometown Hero"
+  ],
+  "urls": [
+   "https://drinkroot.com/blogs/about-kava/kava-dosage",
+   "https://kavasociety.nz/blog/2018/2/5/what-is-the-right-amount-of-kava",
+   "https://drinkroot.com/blogs/about-kava/kava-dosage-how-much-kava-should-i-take",
+   "https://medx.it.com/is-2-tablespoons-of-kava-a-lot-understanding-kava-usage-and-safety",
+   "https://HometownHeroCBD.com/learn/kava-serving-guidelines-how-much-kava-for-a-safe-and-enjoyable-experience",
+   "https://kavasociety.nz/pages/how-to-prepare-kava"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Vendor dosage blog posts giving grams/tablespoons per serving by powder type win; capsule product pages fill the rest."
+ },
+ {
+  "id": "H4",
+  "question": "How much does a pound of kava cost?",
+  "brands": [
+   "Monterey Bay Herb Co (herbco.com)",
+   "Mountain Rose Herbs",
+   "Root of Happiness",
+   "Starwest Botanicals",
+   "Nakamal At Home",
+   "Walmart"
+  ],
+  "urls": [
+   "https://herbco.com/p-924-kava-kava-root-powder.aspx",
+   "https://kavafacts.substack.com/p/kava-types",
+   "https://mountainroseherbs.com/kava-kava-root",
+   "https://kavaforums.com/forum/threads/kava-types-the-three-distinct-types-of-powdered-kava-products.17623/",
+   "https://rootofhappinesskava.com/products/fresh-frozen-kava-1lb",
+   "https://www.starwest-botanicals.com/product/4oz-kava-kava-root-powder.html"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Product listings with 1 lb prices plus one 'kava types' guide citing average US price per pound by form."
+ },
+ {
+  "id": "H5",
+  "question": "What is the difference between waka and lawena kava?",
+  "brands": [
+   "Kavahana",
+   "Dua Na Bilo"
+  ],
+  "urls": [
+   "https://kavaforums.com/forum/threads/laterals-lewena-and-kasa.18279/latest",
+   "https://kavaforums.com/forum/goto/post?id=190404",
+   "https://kavaforums.com/forum/goto/post?id=130990",
+   "https://kavahana.beehiiv.com/p/the-origins-of-kava-strains",
+   "https://kavaforums.com/forum/threads/premium-fijian-lawena-kava-root-powder.10490/",
+   "https://www.desertcart.com.cy/products/7098224"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Kava Forums threads and one newsletter answer; no dedicated explainer page, and sources conflict on what lawena is. Weak field."
+ },
+ {
+  "id": "H6",
+  "question": "Is aged kava root stronger?",
+  "brands": [
+   "Kava Society (NZ)",
+   "Gaia Herbs"
+  ],
+  "urls": [
+   "https://kavaforums.com/forum/threads/relationship-between-kava-age-and-quality.2541/",
+   "https://medx.it.com/is-fiji-kava-strong-separating-fact-from-reputation",
+   "https://kavasociety.nz/shop/p/mightyroots",
+   "https://kavaforums.com/forum/goto/post?id=192134",
+   "https://medx.it.com/does-kava-lose-potency-over-time",
+   "https://www.goodrx.com/well-being/supplements-herbs/kava-use-benefits-side-effects"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": true,
+  "note": "No page directly answers; an old forum thread on plant age and generic potency articles stand in. Content gap."
+ },
+ {
+  "id": "H7",
+  "question": "How do I make kava at home with traditional grind powder?",
+  "brands": [
+   "Kavahana",
+   "Drinkroot",
+   "Kava Amazon"
+  ],
+  "urls": [
+   "https://www.pdxmonthly.com/thrive/2025/02/kava-drink-recipes-classic-to-modern-twists",
+   "https://kavahana.beehiiv.com/p/the-4-different-ways-to-make-kava-at-home",
+   "https://Erowid.org/kava/kava_recipe1.shtml",
+   "https://www.thetechedvocate.org/3-ways-to-make-kava/",
+   "https://drinkroot.com/blogs/about-kava/how-to-make-kava",
+   "https://medium.com/@thekavaamazon/how-to-prepare-kava-drink-58e685c985da"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Step-by-step how-to pages (knead, strain, water temp, amounts) win; mix of vendor blogs, sponsored media, generic recipe sites."
+ },
+ {
+  "id": "H8",
+  "question": "What is the strongest kava I can buy?",
+  "brands": [
+   "Fiji Vanua Kava",
+   "Sunmed (herb.co guide)"
+  ],
+  "urls": [
+   "https://kavaforums.com/forum/goto/post?id=192134",
+   "https://scienceinsights.org/what-is-the-best-kava-to-buy-types-effects/",
+   "https://medx.it.com/understanding-what-is-the-strongest-version-of-kava",
+   "https://bestreviews.com/articles/health-and-wellness/supplements/health-best-kava-supplement",
+   "https://herb.co/guides/buy-best-kava-products-online",
+   "https://doubleblindmag.com/where-to-buy-kava/"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Forum thread and generic explainer articles win; no named seller is cited as strongest. Fiji Loa Waka mentioned as cultivar."
+ },
+ {
+  "id": "H9",
+  "question": "Best Fijian kava brands",
+  "brands": [
+   "Heritage Kava",
+   "FijiKava",
+   "Fiji Vanua Kava",
+   "Koa Kava",
+   "Leilo",
+   "Fiji Brothers Kava"
+  ],
+  "urls": [
+   "https://www.bestproductsreviews.co.uk/fiji-kava",
+   "https://ca.trustpilot.com/review/fijikava.com",
+   "https://www.findthisbest.com/brand/875335-fijikava",
+   "https://www.tastingtable.com/1963301/kava-drink-brands-ranked-worst-best",
+   "https://www.aol.com/articles/absolute-best-kava-drink-brand-164000929.html",
+   "https://kavasociety.nz/blogs/default-blog/whats-the-best-kava-whats-the-best-kava-cultivar"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": true,
+  "note": "No independent ranking of Fijian root brands; algorithmic review aggregators, Trustpilot and canned-drink rankings fill in. Content gap."
+ },
+ {
+  "id": "H10",
+  "question": "How many servings are in a pound of kava?",
+  "brands": [
+   "Drinkroot",
+   "Kava Society (NZ)",
+   "Kava Haven",
+   "Monterey Bay Herb Co (herbco.com)",
+   "The Source Bulk Foods",
+   "Hometown Hero"
+  ],
+  "urls": [
+   "https://drinkroot.com/blogs/about-kava/kava-dosage",
+   "https://HometownHeroCBD.com/learn/kava-serving-guidelines-how-much-kava-for-a-safe-and-enjoyable-experience",
+   "https://kavasociety.nz/blog/2018/2/5/what-is-the-right-amount-of-kava",
+   "https://kava-haven-lurfv9hrxkn.gorgias.help/en-US/how-much-should-i-drink-1120385",
+   "https://kavafinders-git.pages.dev/products/powder/",
+   "https://kavaforums.com/forum/threads/kava-gathering-for-30-people.19819/"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": true,
+  "note": "No page answers directly; dosage posts and one product-form page (30-50 servings/lb) are stitched together. Content gap."
+ },
+ {
+  "id": "H11",
+  "question": "What do I need to make traditional kava (strainer bag, bowl)?",
+  "brands": [
+   "Kava Society NZ",
+   "Root of Happiness (drinkroot.com)"
+  ],
+  "urls": [
+   "https://kavasociety.nz/how-to-prepare-kava",
+   "https://kavasociety.nz/blog/kavastrainerbags",
+   "https://kavasociety.nz/products/kava-strainer-bag",
+   "https://drinkroot.com/blogs/about-kava/how-to-make-kava",
+   "https://drinkroot.com/blogs/about-kava/making-kava-without-strainer",
+   "https://www.hawaii-guide.com/hawaii-eats/recipes/awa"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Vendor how-to guides and strainer-bag product/blog pages win; museum pages on tanoa bowls fill the rest."
+ },
+ {
+  "id": "H12",
+  "question": "Is freshly ground kava better than pre-ground?",
+  "brands": [
+   "Kava Society NZ",
+   "Root of Happiness (drinkroot.com)"
+  ],
+  "urls": [
+   "https://kavasociety.nz/types-and-forms-of-kava",
+   "https://kavaforums.com/forum/threads/potency-frustration.5792",
+   "https://drinkroot.com/blogs/about-kava/traditional-grind-or-instant-kava",
+   "https://kavasociety.nz/basic-information",
+   "https://www.tastingtable.com/1852295/how-kava-is-made/",
+   "https://kavafacts.substack.com/p/kava-types"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": true,
+  "note": "No page directly compares fresh-ground vs pre-ground; results are general kava-forms pages and forum threads."
+ },
+ {
+  "id": "H13",
+  "question": "Where can I buy waka kava powder?",
+  "brands": [
+   "Wakacon",
+   "Happy Hippo",
+   "Bula Kava House",
+   "Vudekava",
+   "Mountain Rose Herbs",
+   "Loa Waka (via r/Kava vendor wiki)"
+  ],
+  "urls": [
+   "https://doubleblindmag.com/where-to-buy-kava/",
+   "https://reddit.sudovanilla.org/r/Kava/wiki/vendors",
+   "https://reach.dog/shop/happy-hippo/products/kava-root-waka-kava-powder-for-kava-tea",
+   "https://reach.dog/shop/bula-kava-house/products/kava-root-waka-kava-powder",
+   "https://www.desertcart.nz/products/5184749",
+   "https://mountainroseherbs.com/kava-kava-powder"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Product listings (mostly marketplace/aggregator mirrors of Wakacon) plus a where-to-buy roundup and Reddit vendor wiki."
+ },
+ {
+  "id": "H14",
+  "question": "How long does kava powder last after opening?",
+  "brands": [
+   "Mountain Rose Herbs",
+   "NOW Foods"
+  ],
+  "urls": [
+   "https://shelflife-6qt.pages.dev/product/kava-drink-mix",
+   "https://www.tapatalk.com/groups/kavalounge/how-do-y-all-store-your-kava-root-t595.html",
+   "https://medx.it.com/does-kava-lose-potency-over-time",
+   "https://kavaforums.com/forum/threads/how-long-does-kava-stay-fresh.1218",
+   "https://kavaforums.com/forum/threads/what-causes-kava-spoilage.18749/",
+   "https://cycookery.com/article/how-long-can-i-refrigerate-prepared-kava"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": true,
+  "note": "Thin: low-quality shelf-life sites and forum threads; no authoritative vendor answer on opened powder."
+ },
+ {
+  "id": "H15",
+  "question": "What does \"noble kava\" mean and how do I know I'm buying it?",
+  "brands": [
+   "Kava Society NZ"
+  ],
+  "urls": [
+   "https://biologyinsights.com/what-is-noble-kava-effects-safety-standards/",
+   "https://en.wikipedia.org/wiki/Kava",
+   "https://kavasociety.nz/purity-and-quality",
+   "https://kavafinders-git.pages.dev/noble-kava/",
+   "https://openresearch-repository.anu.edu.au/bitstreams/a49c9036-d63f-436b-a080-3eb7b483a2f7/download",
+   "https://researchcommons.waikato.ac.nz/bitstreams/73d4ab05-3513-4f5e-be93-20f98041da86/download"
+  ],
+  "baykava": false,
+  "bar_named": null,
+  "no_source": false,
+  "note": "Explainer pages, Wikipedia, academic papers and one vendor purity/quality page; few US sellers present."
+ },
+ {
+  "id": "L1",
+  "question": "Kava bars near San Francisco",
+  "brands": [
+   "Kava Lounge (901 Divisadero, SF)",
+   "MeloMelo Kava Bar (Berkeley)",
+   "Ocean Beach Cafe",
+   "Archimedes Banya"
+  ],
+  "urls": [
+   "https://www.7x7.com/east-bay/two-new-kava-bars-chill-out-bay-area-calming-natural-concoction",
+   "https://matadornetwork.com/read/6-fun-spots-evening-bay-area-without-alcohol",
+   "https://kqed.org/bayareabites/114600/buzzy-beverages-3-ancient-libations-to-take-the-edge-off-modern-times",
+   "https://eastbayexpress.com/?p=492236",
+   "https://kavawiki.pages.dev/kava-bars/kava-lounge",
+   "https://sfist.com/2016/04/05/kava_lounge_divisadero_opening"
+  ],
+  "baykava": false,
+  "bar_named": "No - San Bruno bar not named",
+  "no_source": false,
+  "note": "Older local-media roundups (7x7, KQED, SFist, East Bay Express) and directories; SF and East Bay bars only."
+ },
+ {
+  "id": "L2",
+  "question": "Kava bar in San Bruno CA",
+  "brands": [
+   "Kava Bar (630 San Mateo Ave, San Bruno)"
+  ],
+  "urls": [
+   "https://kavawiki.pages.dev/kava-bars/kava-bar",
+   "https://projects.sfchronicle.com/2017/embed-san-bruno/interactive",
+   "https://www.atly.com/location/KavaBar",
+   "https://www.superpages.com/san-bruno-ca/taverns",
+   "https://www.7x7.com/east-bay/two-new-kava-bars-chill-out-bay-area-calming-natural-concoction",
+   "https://www.opentable.com/cuisine/best-cafe-restaurants-san-bruno-ca"
+  ],
+  "baykava": false,
+  "bar_named": "Yes - as \"Kava Bar\", 630 San Mateo Ave, San Bruno CA 94066 (no Bay Kava branding)",
+  "no_source": false,
+  "note": "Third-party directories (kavawiki, atly) and a 2017 SF Chronicle feature win; no first-party page."
+ },
+ {
+  "id": "L3",
+  "question": "Where can I buy kava powder in the Bay Area?",
+  "brands": [
+   "MeloMelo Kava Bar",
+   "Rootwater",
+   "Bula Kava (Hayward)",
+   "Mountain Rose Herbs",
+   "Herbco",
+   "Tui Kava (Walmart)"
+  ],
+  "urls": [
+   "https://eastbayexpress.com/?p=492236",
+   "https://order.online/store/-24462384/",
+   "https://doubleblindmag.com/where-to-buy-kava/",
+   "https://www.7x7.com/east-bay/two-new-kava-bars-chill-out-bay-area-calming-natural-concoction",
+   "https://mountainroseherbs.com/kava-kava-powder",
+   "https://herbco.com/p-924-kava-kava-root-powder.aspx"
+  ],
+  "baykava": false,
+  "bar_named": "No - San Bruno bar not named",
+  "no_source": true,
+  "note": "No page names a Bay Area powder retailer; East Bay bar articles and national online sellers fill in."
+ },
+ {
+  "id": "L4",
+  "question": "Best kava bars on the San Francisco Peninsula",
+  "brands": [
+   "Kava Lounge (901 Divisadero, SF)",
+   "The Center SF",
+   "MeloMelo Kava Bar (Berkeley)"
+  ],
+  "urls": [
+   "https://www.7x7.com/east-bay/two-new-kava-bars-chill-out-bay-area-calming-natural-concoction",
+   "https://matadornetwork.com/read/6-fun-spots-evening-bay-area-without-alcohol",
+   "https://kavawiki.pages.dev/kava-bars/kava-lounge",
+   "https://californiainsider.com/california-news/lifestyle/food/kava-bars-a-relaxing-social-experience-5864708",
+   "https://kqed.org/bayareabites/114600/buzzy-beverages-3-ancient-libations-to-take-the-edge-off-modern-times",
+   "https://eastbayexpress.com/?p=492236"
+  ],
+  "baykava": false,
+  "bar_named": "No - San Bruno bar not named; no Peninsula bar surfaced at all",
+  "no_source": true,
+  "note": "No Peninsula-specific page exists; same SF/East Bay media roundups rank by default."
+ },
+ {
+  "id": "L5",
+  "question": "Kava bar near SFO airport",
+  "brands": [
+   "Kava Bar (630 San Mateo Ave)",
+   "MeloMelo Kava Bar (Berkeley)",
+   "Kava Lounge"
+  ],
+  "urls": [
+   "https://www.atly.com/location/KavaBar",
+   "https://next.airbnb.com/things-to-do/places/1957542",
+   "https://benable.com/favoritefindsbyh/things-i-recommend-near-sfo-local-gems-to-explore-before-or-after-your-flight",
+   "https://www.7x7.com/east-bay/two-new-kava-bars-chill-out-bay-area-calming-natural-concoction",
+   "https://matadornetwork.com/read/6-fun-spots-evening-bay-area-without-alcohol",
+   "https://www.kqed.org/food/1335860/5-restaurants-near-sfo-worth-landing-at"
+  ],
+  "baykava": false,
+  "bar_named": "Yes - as \"Kava Bar\", 630 San Mateo Ave, via atly.com aggregator only (city not stated in result)",
+  "no_source": true,
+  "note": "Only one aggregator listing (atly.com) ties the bar to SFO; otherwise off-target SF/East Bay roundups."
+ },
+ {
+  "id": "S1",
+  "question": "Is kava safe to drink?",
+  "brands": [],
+  "urls": [
+   "https://health.clevelandclinic.org/what-is-kava",
+   "https://www.nccih.nih.gov/news/alerts/kava/",
+   "https://health.hawaii.gov/food-drug/files/2024/01/DOH-GRAS-Determination-for-Awa.pdf",
+   "https://healthdirect.gov.au/kava",
+   "https://www.nccih.nih.gov/health/kava",
+   "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/ConsumerFactsKava.aspx"
+  ],
+  "baykava": false,
+  "bar_named": "n/a (not a local question)",
+  "no_source": false,
+  "note": "Government and hospital health pages dominate; no kava vendors cited. Hawaii DOH GRAS ruling favors traditional water prep."
+ },
+ {
+  "id": "S2",
+  "question": "Is kava legal in California?",
+  "brands": [
+   "Kava Coalition (advocacy group, not a seller)"
+  ],
+  "urls": [
+   "https://www.cdph.ca.gov/Programs/CEH/DFDCS/Pages/FDBPrograms/FoodSafetyProgram/ConsumerFactsKava.aspx",
+   "https://www.cdph.ca.gov/Programs/CEH/DFDCS/CDPH%20Document%20Library/FDB/FoodSafetyProgram/KavaFactSheet.pdf",
+   "https://vicentellp.com/insights/kava-and-kanna-regulation-safety-and-market-trends-for-novel-ingredients/",
+   "https://isitlegaldb.pages.dev/is-kava-legal-california",
+   "https://www.eznewswire.com/newsroom/california-department-public-health-kava-guidance-status-traditional-preparation",
+   "https://fijiglobalnews.com/california-grants-water-based-kava-food-status-redefining-kava-bars"
+  ],
+  "baykava": false,
+  "bar_named": "No. No San Bruno bar or any specific California kava bar named.",
+  "no_source": false,
+  "note": "CDPH fact sheet (Feb 2026 revision) wins, plus law-firm, press-release and state-legality table pages; no vendors."
+ },
+ {
+  "id": "S3",
+  "question": "Can kava hurt your liver?",
+  "brands": [],
+  "urls": [
+   "https://www.ncbi.nlm.nih.gov/books/NBK548637/",
+   "https://www.tga.gov.au/safety/safety-alerts/kava-consumer-advice-kava",
+   "https://www.poison.org/articles/2016-jun/kava",
+   "https://jamanetwork.com/journals/jama/article-abstract/186893",
+   "https://sciencebasedmedicine.org/kava-and-liver-damage/",
+   "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/kava"
+  ],
+  "baykava": false,
+  "bar_named": "n/a (not a local question)",
+  "no_source": false,
+  "note": "NIH LiverTox, regulators, poison control and medical journals win; many sources are 2002-2008 era; no vendors."
+ },
+ {
+  "id": "S4",
+  "question": "Can you drink kava and alcohol together?",
+  "brands": [],
+  "urls": [
+   "https://health.clevelandclinic.org/what-is-kava",
+   "https://healthdirect.gov.au/kava",
+   "https://pubmed.ncbi.nlm.nih.gov/16203421/",
+   "https://www.drugs.com/food-interactions/kava.html",
+   "https://www.mskcc.org/cancer-care/patient-education/herbs/kava",
+   "https://www.health.nsw.gov.au/aod/resources/Pages/kava-clinical-factsheet.aspx"
+  ],
+  "baykava": false,
+  "bar_named": "n/a (not a local question)",
+  "no_source": false,
+  "note": "Hospital, government and drug-interaction pages win; one kava forum thread on spacing; no vendors."
+ },
+ {
+  "id": "S5",
+  "question": "Is kava the same as kratom?",
+  "brands": [],
+  "urls": [
+   "https://www.doctronic.ai/blog/kava-vs-kratom/",
+   "https://www.bloomberg.com/news/articles/2023-11-10/kratom-and-kava-what-it-is-legality-dangers-and-side-effects",
+   "https://recovered.org/other/kratom/kava-vs-kratom",
+   "https://floridarehab.com/drugs/kratom/kratom-vs-kava/",
+   "https://www.ibtimes.com/kratom-vs-kava-whats-difference-3537830",
+   "https://www.nutraingredients.com/Article/2025/11/04/is-kratom-tarnishing-kavas-rep/"
+  ],
+  "baykava": false,
+  "bar_named": "n/a (not a local question)",
+  "no_source": false,
+  "note": "\"Kava vs kratom\" explainer articles from news, rehab and telehealth sites win; no kava vendors in this result set."
+ },
+ {
+  "id": "C1",
+  "question": "Fiji kava vs Vanuatu kava",
+  "brands": [],
+  "urls": [
+   "https://EN.wikipedia.com/wiki/Kava_culture",
+   "https://www.wikipedia.com/wiki/Kava",
+   "https://repository.usp.ac.fj/id/eprint/11179/1/Fiji_Kava.pdf",
+   "https://civilbeat.org/2021/08/kava-the-pacifics-economic-diamond-is-being-coveted-by-competitors/",
+   "https://www.atlasobscura.com/articles/kava-laws",
+   "https://www.nzherald.co.nz/the-listener/world/the-rise-of-kava-in-america-innovative-or-cultural-blasphemy/5AAHPDADLNA2DJMBIWBDOIQYCQ"
+  ],
+  "baykava": false,
+  "bar_named": "n/a (not a local question)",
+  "no_source": true,
+  "note": "No direct head-to-head page; Wikipedia, academic PDFs and news fill in. Clear content gap for a buyer comparison."
+ },
+ {
+  "id": "C2",
+  "question": "Traditional grind kava vs instant kava",
+  "brands": [
+   "Drinkroot (Root)",
+   "Kava Society NZ",
+   "Kavahana",
+   "Root & Pestle"
+  ],
+  "urls": [
+   "https://drinkroot.com/blogs/about-kava/traditional-grind-or-instant-kava",
+   "https://kavafacts.substack.com/p/kava-types",
+   "https://www.tastingtable.com/1852295/how-kava-is-made/",
+   "https://differ.blog/p/instant-kava-vs-traditional-kava-which-one-works-best-for-you-cd9fce",
+   "https://kavasociety.nz/types-and-forms-of-kava",
+   "https://kavahana.beehiiv.com/p/the-4-different-ways-to-make-kava-at-home"
+  ],
+  "baykava": false,
+  "bar_named": "n/a (not a local question)",
+  "no_source": false,
+  "note": "Vendor blog posts titled as the exact comparison win (Drinkroot first), with cost-per-serving and prep-time figures."
+ },
+ {
+  "id": "C3",
+  "question": "Qamea Kava vs Kava Depot for wholesale",
+  "brands": [
+   "Drinkroot",
+   "Kava Society NZ",
+   "Kavahana",
+   "Kava Haven (Faire)",
+   "Mitra9",
+   "Mountain Rose Herbs"
+  ],
+  "urls": [
+   "https://www.faire.com/brand/b_cacvwtkxhp",
+   "https://onrec.com/node/127281",
+   "https://fijikava.yolasite.com/",
+   "https://mountainroseherbs.com/kava-kava-root",
+   "https://drinkroot.com/wholesale",
+   "https://doubleblindmag.com/where-to-buy-kava/"
+  ],
+  "baykava": false,
+  "bar_named": "n/a (not a local question)",
+  "no_source": true,
+  "note": "Neither Qamea Kava nor Kava Depot surfaced; generic wholesale pages and Faire listings fill the gap."
+ },
+ {
+  "id": "C4",
+  "question": "Alternatives to Kalm with Kava",
+  "brands": [
+   "Bula Kava House",
+   "Nakamal at Home",
+   "Gaia Herbs",
+   "NOW Supplements",
+   "Nutricost",
+   "Leilo"
+  ],
+  "urls": [
+   "https://www.ubuy.com.cv/en/brand/kava-kalm",
+   "https://www.walmart.com/ip/2297504138",
+   "https://www.walmart.com/ip/47439522",
+   "https://us.fullscript.com/catalog/products/kava-calm-px/U3ByZWU6OlZhcmlhbnQtMTAxNzA2",
+   "https://www.desertcart.tw/products/431724759-kalm-with-kava-borongoru-micronized-kava-4-oz",
+   "https://merckmanuals.com/professional/special-subjects/dietary-supplements/kava"
+  ],
+  "baykava": false,
+  "bar_named": "n/a (not a local question)",
+  "no_source": true,
+  "note": "No real alternatives/comparison page; marketplace product listings (Walmart, Ubuy, Desertcart) and capsule supplements fill in."
+ },
+ {
+  "id": "C5",
+  "question": "Root of Happiness vs Fiji Vanua Kava",
+  "brands": [
+   "Root of Happiness",
+   "Fiji Kava (brand)",
+   "Mountain Rose Herbs"
+  ],
+  "urls": [
+   "https://rootofhappinesskava.com/blogs/articles/kava-strains-based-cultivation",
+   "https://rootofhappinesskava.com/pages/about-kava",
+   "https://rootofhappinesskava.com/pages/about-us",
+   "https://rootofhappinesskava.com/blogs/articles/fiji-kava-traditions-yaqona",
+   "https://www.theaureview.com/?p=106055",
+   "https://rootofhappinesskava.com/products/fresh-frozen-fijian-kava-1lb"
+  ],
+  "baykava": false,
+  "bar_named": "n/a (not a local question)",
+  "no_source": true,
+  "note": "No comparison page; Root of Happiness's own blog owns results. Fiji Vanua Kava did not surface at all."
+ }
+]
